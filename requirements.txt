@@ -1,5 +1,5 @@
 fastapi[all]
-pytest==5.4.1
+pytest==9.0.3
 requests==2.31.0
 elasticsearch-dsl>=6.0.0,<7.0.0
 python-dotenv==0.13.0
